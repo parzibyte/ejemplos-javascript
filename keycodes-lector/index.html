@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keycodes</title>
+</head>
+<body>
+    <input type="text" id="input">
+    <pre id="salida"></pre>
+    <script>
+        document.addEventListener("DOMContentLoaded", ()=>{
+            const $input = document.querySelector("#input");
+            const $salida = document.querySelector("#salida");
+            $input.addEventListener("keyup", (evento)=>{
+                console.log({evento})
+                $salida.textContent+=`${(new Date()).toLocaleString( )} ${evento.keyCode}
+`;
+            })
+        });
+    </script>
+</body>
+</html>
